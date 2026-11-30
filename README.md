@@ -1,6 +1,6 @@
 # e-commerce
 
-跨境电商和服装电商的产品、开源项目与运营笔记。
+跨境电商和服装电商的产品和开源项目。
 
 GitHub 项目按 Star 从高到低排列（截至 2026-11-30）。
 
@@ -19,7 +19,3 @@ GitHub 项目按 Star 从高到低排列（截至 2026-11-30）。
 - [cross-border-ecommerce-skills](https://github.com/noique/cross-border-ecommerce-skills) — 111 ★。跨境电商和 DTC 出海技能库，覆盖 Amazon 运营、广告、财务、联盟、红人和 VOC。事实标注来源，数据不足时不编造数字。
 - [ecommerce-skills](https://github.com/dlazy-ai/ecommerce-skills) — 96 ★。电商视觉生产技能库，26 个可组合技能，从平铺上身、裂变套图、详情页做到主图视频、投前质检和平台合规。
 - [awesome-ecommerce-skills](https://github.com/finsilabs/awesome-ecommerce-skills) — 69 ★。181 个电商开发技能，覆盖支付、结账和多平台店铺搭建，让 AI 助手按最佳实践写可上线代码。
-
-## 笔记
-
-Listing 创作不是凭空写提示词，而是基于竞品评论数据挖掘（分析差评痛点）、流量词分析等市场数据，再生成标题、五点描述和产品 Brief。视觉上也服务于运营：从一张白底图出发，生成全套场景图、A+ 详情图，或通过相似图裂变产出多版本素材，用于测款和广告投放。
