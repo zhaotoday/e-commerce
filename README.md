@@ -11,10 +11,14 @@ GitHub 项目按 Star 从高到低排列（截至 2026-11-30）。
 
 ## 开源项目
 
-- [AI-Cross-Border-Ecommerce-Agent-Toolkit](https://github.com/heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit) — 1515 ★。把跨境运营 SOP 拆成 7 个 Agent 工作流：市场分析、产品策略、商品内容、主图与详情图、短视频、广告优化、评论分析。附 Prompt、模板和案例。
+- [eCommerce-Skills](https://github.com/nexscope-ai/eCommerce-Skills) — 1583 ★。多平台卖家的 Agent Skills，覆盖 Amazon、Shopify、eBay、Etsy、TikTok Shop 和 Walmart 的选品、增长、营销、供应链和经营分析。
+- [AI-Cross-Border-Ecommerce-Agent-Toolkit](https://github.com/heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit) — 1517 ★。把跨境运营 SOP 拆成 7 个 Agent 工作流：市场分析、产品策略、商品内容、主图与详情图、短视频、广告优化、评论分析。附 Prompt、模板和案例。
+- [amazon-sorftime-research-MCP-skill](https://github.com/liangdabiao/amazon-sorftime-research-MCP-skill) — 1319 ★。接 Sorftime、Sif、西柚和卖家精灵的亚马逊分析技能，覆盖 Listing 穿透、品类选品、关键词、差评和 1688 寻源。
 - [amazon-skills](https://github.com/zach22-1999/amazon-skills) — 276 ★。亚马逊卖家的 Agent Skills，覆盖选品分析、微创新需求验证、Listing 体检、广告搜索词和 CVR 诊断。
 - [awesome-amazon-ec-skills](https://github.com/hikari0511/awesome-amazon-ec-skills) — 274 ★。亚马逊跨境场景的 Agent Skills 合集，覆盖选品、竞品、Listing、视觉、数据、广告、评论，以及 1688 供货上游。
 - [cross-border-ecommerce-skills](https://github.com/noique/cross-border-ecommerce-skills) — 111 ★。跨境电商和 DTC 出海技能库，覆盖 Amazon 运营、广告、财务、联盟、红人和 VOC。事实标注来源，数据不足时不编造数字。
+- [ecommerce-skills](https://github.com/dlazy-ai/ecommerce-skills) — 96 ★。电商视觉生产技能库，26 个可组合技能，从平铺上身、裂变套图、详情页做到主图视频、投前质检和平台合规。
+- [awesome-ecommerce-skills](https://github.com/finsilabs/awesome-ecommerce-skills) — 69 ★。181 个电商开发技能，覆盖支付、结账和多平台店铺搭建，让 AI 助手按最佳实践写可上线代码。
 
 ## 笔记
 
