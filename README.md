@@ -19,6 +19,7 @@ GitHub 项目按 Star 从高到低排列（截至 2026-11-30）。
 - [ecommerce-image-suite](https://github.com/wzj177/ecommerce-image-suite) — 514 ★。电商商品图套图技能，从商品图分析、卖点提炼、提示词组织到成图，覆盖淘宝、京东、拼多多、抖音，以及独立站和 Amazon。
 - [amazon-skills](https://github.com/zach22-1999/amazon-skills) — 276 ★。亚马逊卖家的 Agent Skills，覆盖选品分析、微创新需求验证、Listing 体检、广告搜索词和 CVR 诊断。
 - [awesome-amazon-ec-skills](https://github.com/hikari0511/awesome-amazon-ec-skills) — 274 ★。亚马逊跨境场景的 Agent Skills 合集，覆盖选品、竞品、Listing、视觉、数据、广告、评论，以及 1688 供货上游。
+- [ecommerce-video-skills](https://github.com/xianyu110/ecommerce-video-skills) — 173 ★。12 个电商短视频技能，覆盖钩子、卖点分镜、图生视频、配音字幕和 ffmpeg 成片，可导出到抖音、TikTok Shop 和视频号。
 - [nexscope-ecommerce-skills](https://github.com/nexscope-ai/nexscope-ecommerce-skills) — 141 ★。141 个可移植电商技能，覆盖市场调研、选品、关键词、趋势、寻源、专利筛查、多模态任务和 GEO。
 - [ecommerce-ai-skills](https://github.com/kangise/ecommerce-ai-skills) — 134 ★。跨境电商知识库：69 篇三语指南、878 条提示词和 9 个技能，可作 Claude Code 插件或经 MCP 使用。事实标注日期并经 CI 校验。
 - [cross-border-ecommerce-skills](https://github.com/noique/cross-border-ecommerce-skills) — 111 ★。跨境电商和 DTC 出海技能库，覆盖 Amazon 运营、广告、财务、联盟、红人和 VOC。事实标注来源，数据不足时不编造数字。
